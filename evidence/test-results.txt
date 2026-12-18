@@ -1,0 +1,57 @@
+SWYNEX TASK 01 - VALIDATION EXECUTION LOG
+=============================================
+Source rows: 24
+Source ISO-valid dates: 0/24
+
+T01 - Normal input
+Expected: Accept a valid record.
+Observed: Accepted
+Errors: []
+Result: PASS
+
+T02 - Missing or empty input
+Expected: Reject a record with a missing required field.
+Observed: Rejected: application_id is required
+Errors: ['application_id is required']
+Result: PASS
+
+T03 - Constraint violation
+Expected: Reject a record with a non-ISO date.
+Observed: Rejected: submitted_date must be ISO date/time
+Errors: ['submitted_date must be ISO date/time']
+Result: PASS
+
+T04 - Duplicate application ID
+Expected: Reject a duplicate application_id.
+Observed: Rejected: application_id must be unique
+Errors: ['application_id must be unique']
+Result: PASS
+
+SOURCE DATA VALIDATION
+==============================
+Total rows: 24
+Rows with validation errors: 24
+Row 1: ['submitted_date must be ISO date/time']
+Row 2: ['submitted_date must be ISO date/time']
+Row 3: ['submitted_date must be ISO date/time']
+Row 4: ['submitted_date must be ISO date/time']
+Row 5: ['submitted_date must be ISO date/time']
+Row 6: ['submitted_date must be ISO date/time']
+Row 7: ['submitted_date must be ISO date/time']
+Row 8: ['submitted_date must be ISO date/time']
+Row 9: ['submitted_date must be ISO date/time']
+Row 10: ['submitted_date must be ISO date/time']
+Row 11: ['submitted_date must be ISO date/time']
+Row 12: ['submitted_date must be ISO date/time']
+Row 13: ['submitted_date must be ISO date/time']
+Row 14: ['submitted_date must be ISO date/time']
+Row 15: ['submitted_date must be ISO date/time']
+Row 16: ['submitted_date must be ISO date/time']
+Row 17: ['submitted_date must be ISO date/time']
+Row 18: ['submitted_date must be ISO date/time']
+Row 19: ['submitted_date must be ISO date/time']
+Row 20: ['submitted_date must be ISO date/time']
+Row 21: ['submitted_date must be ISO date/time']
+Row 22: ['submitted_date must be ISO date/time']
+Row 23: ['submitted_date must be ISO date/time']
+Row 24: ['submitted_date must be ISO date/time']

@@ -1,0 +1,5 @@
+test_id,test_case,expected,observed,pass_fail,evidence
+T01,Normal input,Accept a valid record.,Accepted,PASS,Test T01; errors=[]
+T02,Missing or empty input,Reject a record with a missing required field.,Rejected: application_id is required,PASS,Test T02; errors=['application_id is required']
+T03,Constraint violation,Reject a record with a non-ISO date.,Rejected: submitted_date must be ISO date/time,PASS,Test T03; errors=['submitted_date must be ISO date/time']
+T04,Duplicate application ID,Reject a duplicate application_id.,Rejected: application_id must be unique,PASS,Test T04; errors=['application_id must be unique']

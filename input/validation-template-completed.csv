@@ -1,0 +1,4 @@
+test_id,test_case,expected,observed,pass_fail,evidence
+T01,Normal input,Accept record when all five required fields are present and submitted_date is ISO date/time.,Accepted: required fields present=True; ISO date/time valid=True.,PASS,evidence/test-results.txt (T01)
+T02,Missing or empty input,Reject record when a required field is empty.,Rejected: missing required field(s)=application_id.,PASS,evidence/test-results.txt (T02)
+T03,Constraint violation,Reject submitted_date that is not ISO date/time.,Rejected: value 'Submitted Date 1' is not parseable as ISO date/time.,PASS,evidence/test-results.txt (T03)
